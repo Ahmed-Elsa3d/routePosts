@@ -20,4 +20,8 @@ export default defineConfig({
       interval: 300,
     },
   },
+  base: "/routePosts/",
+  build: {
+    outDir: "docs",
+  },
 });
